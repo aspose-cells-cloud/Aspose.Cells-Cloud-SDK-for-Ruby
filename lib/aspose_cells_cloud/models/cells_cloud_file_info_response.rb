@@ -30,6 +30,7 @@ require_relative 'cells_cloud_response'
 
 module AsposeCellsCloud
 
+  # Represents the CellsCloudFileInfo Response.
   class CellsCloudFileInfoResponse < CellsCloudResponse
     # @return [CellsCloudFileInfo]
     attr_accessor :file_info

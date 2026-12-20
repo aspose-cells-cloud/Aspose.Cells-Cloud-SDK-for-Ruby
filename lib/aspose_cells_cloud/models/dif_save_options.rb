@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents the options of saving dif file.
   class DifSaveOptions < SaveOptions
     # @return [String]
     attr_accessor :save_format

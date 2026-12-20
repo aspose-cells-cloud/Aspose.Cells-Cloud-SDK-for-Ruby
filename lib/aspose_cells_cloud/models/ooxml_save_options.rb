@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents options of saving ooxml file.
   class OoxmlSaveOptions < SaveOptions
     # @return [BOOLEAN]
     attr_accessor :export_cell_name

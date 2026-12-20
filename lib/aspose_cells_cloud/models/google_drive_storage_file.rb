@@ -30,6 +30,7 @@ require_relative 'storage_file'
 
 module AsposeCellsCloud
 
+  # Google Drive file or folder information
   class GoogleDriveStorageFile < StorageFile
     # @return [String]
     attr_accessor :mime_type

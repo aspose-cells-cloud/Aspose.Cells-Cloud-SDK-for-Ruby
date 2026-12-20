@@ -30,6 +30,7 @@ require_relative 'paginated_save_options'
 
 module AsposeCellsCloud
 
+  # Represents the options of saving pptx file.
   class PptxSaveOptions < PaginatedSaveOptions
     # @return [BOOLEAN]
     attr_accessor :ignore_hidden_rows

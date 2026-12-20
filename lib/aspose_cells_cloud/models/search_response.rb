@@ -30,6 +30,7 @@ require_relative 'cells_cloud_response'
 
 module AsposeCellsCloud
 
+  # Represents the response containing the results of a text search operation across a workbook.
   class SearchResponse < CellsCloudResponse
     # @return [Array<TextItem>]
     attr_accessor :text_items

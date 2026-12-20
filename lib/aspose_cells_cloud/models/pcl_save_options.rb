@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents the options of saving a PCL (Printer Command Language) file.
   class PclSaveOptions < SaveOptions
     # @return [String]
     attr_accessor :font_full_name

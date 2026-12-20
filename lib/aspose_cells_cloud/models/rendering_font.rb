@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # Font for rendering.
   class RenderingFont
     # @return [String]
     attr_accessor :name

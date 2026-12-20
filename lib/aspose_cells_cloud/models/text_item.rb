@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # Represents a text item found during a text search operation, including its location and content.
   class TextItem
     # @return [String]
     attr_accessor :filename

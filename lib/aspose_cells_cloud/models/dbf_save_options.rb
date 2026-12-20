@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents the options of saving dbf file.
   class DbfSaveOptions < SaveOptions
     # @return [BOOLEAN]
     attr_accessor :export_as_string

@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents options of saving .md file.
   class MarkdownSaveOptions < SaveOptions
     # @return [String]
     attr_accessor :encoding

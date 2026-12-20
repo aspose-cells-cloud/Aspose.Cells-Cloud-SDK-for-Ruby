@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # Represent an area of cells.
   class CellArea
     # @return [Integer]
     attr_accessor :end_column

@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents options of saving .mhtml file.
   class MHtmlSaveOptions < SaveOptions
     # @return [BOOLEAN]
     attr_accessor :export_page_headers

@@ -30,6 +30,7 @@ require_relative 'cells_cloud_response'
 
 module AsposeCellsCloud
 
+  # Represents the response containing aggregate results grouped and summarized by cell color.
   class AggregateResultByColorResponse < CellsCloudResponse
     # @return [Array<AggregateResultByColor>]
     attr_accessor :aggregate_results

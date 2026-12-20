@@ -30,7 +30,7 @@ module Aspose
   module Cells
     module Cloud
       # SDK version. Mirrors the version declared in aspose.cells.cloud.specification.json.
-      VERSION = '26.11.0'
+      VERSION = '26.12.2'
     end
   end
 end

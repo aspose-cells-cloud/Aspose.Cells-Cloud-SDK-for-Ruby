@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents options of saving .json file.
   class JsonSaveOptions < SaveOptions
     # @return [CellArea]
     attr_accessor :export_area

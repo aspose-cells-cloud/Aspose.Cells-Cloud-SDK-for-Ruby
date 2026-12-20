@@ -30,6 +30,7 @@ require_relative 'cells_cloud_response'
 
 module AsposeCellsCloud
 
+  # Represents the Save Response.
   class SaveResponse < CellsCloudResponse
     # @return [SaveResult]
     attr_accessor :save_result

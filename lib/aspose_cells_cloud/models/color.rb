@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # Color.
   class Color
     # @return [Integer]
     attr_accessor :a

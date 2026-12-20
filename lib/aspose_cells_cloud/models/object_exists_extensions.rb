@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # File information extensions.
   class ObjectExistsExtensions
     # Attribute mapping from ruby-style variable name to JSON key.
     def self.attribute_map

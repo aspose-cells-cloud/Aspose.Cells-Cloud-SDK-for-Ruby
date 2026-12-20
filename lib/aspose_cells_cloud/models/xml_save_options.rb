@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents the options of saving an XML file.
   class XmlSaveOptions < SaveOptions
     # @return [Array<Integer>]
     attr_accessor :sheet_indexes

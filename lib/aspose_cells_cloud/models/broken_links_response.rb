@@ -30,6 +30,7 @@ require_relative 'cells_cloud_response'
 
 module AsposeCellsCloud
 
+  # Represents the response containing a list of broken external links found in a workbook.
   class BrokenLinksResponse < CellsCloudResponse
     # @return [Array<BrokenLink>]
     attr_accessor :broken_links

@@ -30,6 +30,7 @@ require_relative 'storage_file'
 
 module AsposeCellsCloud
 
+  # File Version
   class FileVersion < StorageFile
     # @return [String]
     attr_accessor :version_id

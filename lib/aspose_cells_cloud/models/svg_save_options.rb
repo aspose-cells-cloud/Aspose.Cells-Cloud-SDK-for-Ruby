@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents the options of saving .svg file.
   class SvgSaveOptions < SaveOptions
     # @return [Integer]
     attr_accessor :sheet_index

@@ -30,6 +30,7 @@ require_relative 'paginated_save_options'
 
 module AsposeCellsCloud
 
+  # Represents options of saving .docx file.
   class DocxSaveOptions < PaginatedSaveOptions
     # @return [String]
     attr_accessor :default_font

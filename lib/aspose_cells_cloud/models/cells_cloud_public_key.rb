@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # Represents an RSA public key used for encryption in Cells Cloud operations.
   class CellsCloudPublicKey
     # @return [String]
     attr_accessor :exponent

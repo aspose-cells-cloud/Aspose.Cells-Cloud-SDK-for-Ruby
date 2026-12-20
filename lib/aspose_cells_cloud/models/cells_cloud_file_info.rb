@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # Cells Cloud File information description.
   class CellsCloudFileInfo
     # @return [String]
     attr_accessor :name

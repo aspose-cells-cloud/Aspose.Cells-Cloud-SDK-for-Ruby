@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # Watermark for rendering.
   class RenderingWatermark
     # @return [Float]
     attr_accessor :rotation

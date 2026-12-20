@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # Represents all save options
   class SaveOptions
     # @return [String]
     attr_accessor :save_format

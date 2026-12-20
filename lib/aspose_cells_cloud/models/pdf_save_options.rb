@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents options of saving pdf file.
   class PdfSaveOptions < SaveOptions
     # @return [BOOLEAN]
     attr_accessor :display_doc_title

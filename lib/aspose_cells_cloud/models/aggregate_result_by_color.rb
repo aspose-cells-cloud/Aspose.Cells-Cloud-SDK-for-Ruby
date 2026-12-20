@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # Represents the result of an aggregate operation grouped by cell background or font color.
   class AggregateResultByColor
     # @return [String]
     attr_accessor :aggregate_operation

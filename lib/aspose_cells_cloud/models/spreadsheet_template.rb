@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # Provides predefined spreadsheet template file names for common use cases.
   class SpreadsheetTemplate
     # Attribute mapping from ruby-style variable name to JSON key.
     def self.attribute_map

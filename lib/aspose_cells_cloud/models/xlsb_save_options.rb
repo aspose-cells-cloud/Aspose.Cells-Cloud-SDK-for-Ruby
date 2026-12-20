@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents the options of saving .xlsb file.
   class XlsbSaveOptions < SaveOptions
     # @return [BOOLEAN]
     attr_accessor :export_all_column_indexes

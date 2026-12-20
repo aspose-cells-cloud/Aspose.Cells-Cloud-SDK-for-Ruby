@@ -30,6 +30,7 @@ require_relative 'cells_cloud_response'
 
 module AsposeCellsCloud
 
+  # Represents the response containing the CellsCloud public key used for encryption operations.
   class CellsCloudPublicKeyResponse < CellsCloudResponse
     # @return [CellsCloudPublicKey]
     attr_accessor :cells_cloud_public_key

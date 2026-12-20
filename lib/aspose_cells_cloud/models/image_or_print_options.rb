@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # Allows to specify options when rendering worksheet to images, printing worksheet or rendering chart to image.
   class ImageOrPrintOptions
     # @return [String]
     attr_accessor :text_cross_type

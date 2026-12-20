@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents options of saving image file.
   class ImageSaveOptions < SaveOptions
     # @return [String]
     attr_accessor :chart_image_type

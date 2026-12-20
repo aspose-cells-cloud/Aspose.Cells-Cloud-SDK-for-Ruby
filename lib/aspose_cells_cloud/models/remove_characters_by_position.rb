@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # Specifies which characters to remove based on their position within the text.
   class RemoveCharactersByPosition
     # @return [Integer]
     attr_accessor :the_first_n_characters

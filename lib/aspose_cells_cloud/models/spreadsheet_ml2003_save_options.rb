@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents the options of saving .xml file.
   class SpreadsheetML2003SaveOptions < SaveOptions
     # @return [BOOLEAN]
     attr_accessor :export_column_index_of_cell

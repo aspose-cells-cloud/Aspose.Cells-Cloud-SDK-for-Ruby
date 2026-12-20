@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # Represents the data for a save operation, including the save options, target filename, and storage.
   class SaveOptionsData
     # @return [SaveOptions]
     attr_accessor :save_options

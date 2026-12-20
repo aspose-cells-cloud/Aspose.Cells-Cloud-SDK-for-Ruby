@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # Represents the CellsCloud Response.
   class CellsCloudResponse
     # @return [Integer]
     attr_accessor :code

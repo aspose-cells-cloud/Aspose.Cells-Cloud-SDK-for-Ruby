@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # Represents a broken hyperlink found within a spreadsheet, including its location and target address.
   class BrokenLink
     # @return [String]
     attr_accessor :filename

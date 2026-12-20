@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents the options of saving .txt file.
   class TxtSaveOptions < SaveOptions
     # @return [String]
     attr_accessor :quote_type

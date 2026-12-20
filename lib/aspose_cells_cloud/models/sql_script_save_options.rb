@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents the options of saving .sql file.
   class SqlScriptSaveOptions < SaveOptions
     # @return [BOOLEAN]
     attr_accessor :check_if_table_exists

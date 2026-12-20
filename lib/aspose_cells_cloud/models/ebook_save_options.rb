@@ -30,6 +30,7 @@ require_relative 'html_save_options'
 
 module AsposeCellsCloud
 
+  # Represents options of saving an ebook file (e.g. EPUB, MOBI). Inherits HTML export options to generate the ebook content.
   class EbookSaveOptions < HtmlSaveOptions
     # @return [BOOLEAN]
     attr_accessor :export_page_headers

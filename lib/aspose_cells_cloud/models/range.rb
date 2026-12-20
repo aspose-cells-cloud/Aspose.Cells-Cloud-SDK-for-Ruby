@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # Encapsulates the object that represents a range of cells within a spreadsheet.
   class Range
     # @return [Integer]
     attr_accessor :column_count

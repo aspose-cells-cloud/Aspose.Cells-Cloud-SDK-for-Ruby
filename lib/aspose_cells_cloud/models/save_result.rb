@@ -29,6 +29,7 @@ require 'date'
 
 module AsposeCellsCloud
 
+  # Represents save result.
   class SaveResult
     # @return [Array<CellsCloudFileInfo>]
     attr_accessor :documents

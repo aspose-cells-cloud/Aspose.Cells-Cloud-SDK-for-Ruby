@@ -30,6 +30,7 @@ require_relative 'paginated_save_options'
 
 module AsposeCellsCloud
 
+  # Represents the options of saving .xps file.
   class XpsSaveOptions < PaginatedSaveOptions
     # @return [String]
     attr_accessor :default_font

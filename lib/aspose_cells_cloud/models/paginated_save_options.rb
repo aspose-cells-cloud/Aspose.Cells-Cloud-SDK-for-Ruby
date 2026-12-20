@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents the options for pagination.
   class PaginatedSaveOptions < SaveOptions
     # @return [String]
     attr_accessor :default_font

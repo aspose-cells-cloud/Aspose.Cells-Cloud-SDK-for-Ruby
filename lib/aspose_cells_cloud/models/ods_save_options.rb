@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents options of saving .ods file.
   class OdsSaveOptions < SaveOptions
     # @return [String]
     attr_accessor :generator_type

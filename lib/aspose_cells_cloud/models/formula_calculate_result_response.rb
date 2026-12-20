@@ -30,6 +30,7 @@ require_relative 'cells_cloud_response'
 
 module AsposeCellsCloud
 
+  # Represents the response containing the calculated result of a formula in a specified worksheet.
   class FormulaCalculateResultResponse < CellsCloudResponse
     # @return [String]
     attr_accessor :worksheet

@@ -30,6 +30,7 @@ require_relative 'save_options'
 
 module AsposeCellsCloud
 
+  # Represents the options of saving .xls file.
   class XlsSaveOptions < SaveOptions
     # @return [BOOLEAN]
     attr_accessor :match_color
